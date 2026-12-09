@@ -1,0 +1,93 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core/0.9.2/core-0.9.2.module",
+    "group": "br.com.wave",
+    "module": "core",
+    "version": "0.9.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-iosSimulatorArm64Main-0.9.2.klib",
+          "url": "core-iossimulatorarm64-0.9.2.klib",
+          "size": 304457,
+          "sha512": "520a660dcc778482ec91e3ffcd84e07a3335ac4ab0cb8377a29a8d6da3d670b228be561a6fc31dbcc03288f244090427474ef73376e3c46da70f95e52298ba76",
+          "sha256": "00f7b1a60a58f21b917a0ba1918c1e6143e43e9e3b2a5d6fed05a170a8193417",
+          "sha1": "26c7cc2bd296642afe88994440cf44663916d6ef",
+          "md5": "cad7c179fe918792df377d5fcba46229"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-iossimulatorarm64-0.9.2-metadata.jar",
+          "url": "core-iossimulatorarm64-0.9.2-metadata.jar",
+          "size": 261,
+          "sha512": "b98a8f20de2f61a15e796e2fef36d416d27377210adda6a756d44543220f3ed6da5c230d4a8a00e0c7c6e238c9cae600b13706480ea024913a15673f194ff637",
+          "sha256": "02ce2cd41b36f6b8578bd6b2788b8fc566dc556b5c4831111bafabf19ca71cb2",
+          "sha1": "b90a26092aace077e582ab0e6b671304729889d2",
+          "md5": "002d91503e4fdb946fa087254f243a45"
+        }
+      ]
+    }
+  ]
+}
