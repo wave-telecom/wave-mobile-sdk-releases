@@ -1,0 +1,202 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core/0.9.2-rc.2/core-0.9.2-rc.2.module",
+    "group": "br.com.wave",
+    "module": "core",
+    "version": "0.9.2-rc.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "br.com.wave",
+          "module": "runtime",
+          "version": {
+            "strictly": "0.9.2-rc.2",
+            "requires": "0.9.2-rc.2"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "monitoring",
+          "version": {
+            "strictly": "0.9.2-rc.2",
+            "requires": "0.9.2-rc.2"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "composeblocks",
+          "version": {
+            "strictly": "0.9.2-rc.2",
+            "requires": "0.9.2-rc.2"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "viewblocks",
+          "version": {
+            "strictly": "0.9.2-rc.2",
+            "requires": "0.9.2-rc.2"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "webblocks",
+          "version": {
+            "strictly": "0.9.2-rc.2",
+            "requires": "0.9.2-rc.2"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "flows-sdk",
+          "version": {
+            "strictly": "0.9.2-rc.2",
+            "requires": "0.9.2-rc.2"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "flow-wrapper-kmp",
+          "version": {
+            "strictly": "0.9.2-rc.2",
+            "requires": "0.9.2-rc.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core.aar",
+          "url": "core-android-0.9.2-rc.2.aar",
+          "size": 160449,
+          "sha512": "ce8302835c7e04468477d50da2339733695ab5f2299e107b6c75acea290a95ef18a5ef9c0c32d1fb1548292492e704688c0e75c25867447dc56d8a90078e4edb",
+          "sha256": "5af8a6b17e790169ba14d82e266df496ebe1832d721e207d14a411f7eb2d25a2",
+          "sha1": "f40adee9632f69e3ed82617ac6b74b02e2a8afd6",
+          "md5": "46eeb9c3d60afb1ca9555f2cfdb89f1c"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "br.com.wave",
+          "module": "runtime",
+          "version": {
+            "strictly": "0.9.2-rc.2",
+            "requires": "0.9.2-rc.2"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "monitoring",
+          "version": {
+            "strictly": "0.9.2-rc.2",
+            "requires": "0.9.2-rc.2"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "composeblocks",
+          "version": {
+            "strictly": "0.9.2-rc.2",
+            "requires": "0.9.2-rc.2"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "viewblocks",
+          "version": {
+            "strictly": "0.9.2-rc.2",
+            "requires": "0.9.2-rc.2"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "webblocks",
+          "version": {
+            "strictly": "0.9.2-rc.2",
+            "requires": "0.9.2-rc.2"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "flows-sdk",
+          "version": {
+            "strictly": "0.9.2-rc.2",
+            "requires": "0.9.2-rc.2"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "flow-wrapper-kmp",
+          "version": {
+            "strictly": "0.9.2-rc.2",
+            "requires": "0.9.2-rc.2"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core.aar",
+          "url": "core-android-0.9.2-rc.2.aar",
+          "size": 160449,
+          "sha512": "ce8302835c7e04468477d50da2339733695ab5f2299e107b6c75acea290a95ef18a5ef9c0c32d1fb1548292492e704688c0e75c25867447dc56d8a90078e4edb",
+          "sha256": "5af8a6b17e790169ba14d82e266df496ebe1832d721e207d14a411f7eb2d25a2",
+          "sha1": "f40adee9632f69e3ed82617ac6b74b02e2a8afd6",
+          "md5": "46eeb9c3d60afb1ca9555f2cfdb89f1c"
+        }
+      ]
+    }
+  ]
+}
