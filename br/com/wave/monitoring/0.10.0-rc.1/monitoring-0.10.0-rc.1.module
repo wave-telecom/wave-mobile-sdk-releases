@@ -1,0 +1,242 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "br.com.wave",
+    "module": "monitoring",
+    "version": "0.10.0-rc.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.1.0"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.9.1"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "3.1.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "monitoring-metadata-0.10.0-rc.1.jar",
+          "url": "monitoring-0.10.0-rc.1.jar",
+          "size": 42525,
+          "sha512": "8e5a0445fb8a46bf8991a5f0fe4b0ac7745b18f8093e7cdcfe4958d3e35c5c9e48f3dc61cfda05957fc8e5df2d23ec51c2ad9910382806a85288d968886dc965",
+          "sha256": "f038273ea0c3ab92a81daab7443f10186e5c9401c10c3a0c07698315e7e742f4",
+          "sha1": "53ea96afeb2ed177584439668128721de54b7cb8",
+          "md5": "f3a313a605aa67ddeb2f4977bb8d73ea"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../monitoring-android/0.10.0-rc.1/monitoring-android-0.10.0-rc.1.module",
+        "group": "br.com.wave",
+        "module": "monitoring-android",
+        "version": "0.10.0-rc.1"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../monitoring-android/0.10.0-rc.1/monitoring-android-0.10.0-rc.1.module",
+        "group": "br.com.wave",
+        "module": "monitoring-android",
+        "version": "0.10.0-rc.1"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../monitoring-iosarm64/0.10.0-rc.1/monitoring-iosarm64-0.10.0-rc.1.module",
+        "group": "br.com.wave",
+        "module": "monitoring-iosarm64",
+        "version": "0.10.0-rc.1"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../monitoring-iosarm64/0.10.0-rc.1/monitoring-iosarm64-0.10.0-rc.1.module",
+        "group": "br.com.wave",
+        "module": "monitoring-iosarm64",
+        "version": "0.10.0-rc.1"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../monitoring-iossimulatorarm64/0.10.0-rc.1/monitoring-iossimulatorarm64-0.10.0-rc.1.module",
+        "group": "br.com.wave",
+        "module": "monitoring-iossimulatorarm64",
+        "version": "0.10.0-rc.1"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../monitoring-iossimulatorarm64/0.10.0-rc.1/monitoring-iossimulatorarm64-0.10.0-rc.1.module",
+        "group": "br.com.wave",
+        "module": "monitoring-iossimulatorarm64",
+        "version": "0.10.0-rc.1"
+      }
+    },
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../monitoring-iosx64/0.10.0-rc.1/monitoring-iosx64-0.10.0-rc.1.module",
+        "group": "br.com.wave",
+        "module": "monitoring-iosx64",
+        "version": "0.10.0-rc.1"
+      }
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../monitoring-iosx64/0.10.0-rc.1/monitoring-iosx64-0.10.0-rc.1.module",
+        "group": "br.com.wave",
+        "module": "monitoring-iosx64",
+        "version": "0.10.0-rc.1"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../monitoring-jvm/0.10.0-rc.1/monitoring-jvm-0.10.0-rc.1.module",
+        "group": "br.com.wave",
+        "module": "monitoring-jvm",
+        "version": "0.10.0-rc.1"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../monitoring-jvm/0.10.0-rc.1/monitoring-jvm-0.10.0-rc.1.module",
+        "group": "br.com.wave",
+        "module": "monitoring-jvm",
+        "version": "0.10.0-rc.1"
+      }
+    }
+  ]
+}
