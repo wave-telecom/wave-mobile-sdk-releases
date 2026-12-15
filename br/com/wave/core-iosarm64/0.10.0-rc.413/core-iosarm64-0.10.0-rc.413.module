@@ -1,0 +1,93 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core/0.10.0-rc.413/core-0.10.0-rc.413.module",
+    "group": "br.com.wave",
+    "module": "core",
+    "version": "0.10.0-rc.413",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-iosArm64Main-0.10.0-rc.413.klib",
+          "url": "core-iosarm64-0.10.0-rc.413.klib",
+          "size": 399777,
+          "sha512": "82730ed719e54e0dec9667708c93be71a3746e4d1f21eeea226d2085b117844c1e797c38280f260ad6f50f84b4b6ad7ccd9d606b01d7da824ff66bd5e91ada96",
+          "sha256": "a3830be3d9f3d7568d687e18043a7a6384eb164cd389bf5a9e38e5cb9b6db0fb",
+          "sha1": "a706d5ba8666810a2be97109c309558dbd6bd26d",
+          "md5": "1f4dc23fb04366c836b58f2211a16da1"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-iosarm64-0.10.0-rc.413-metadata.jar",
+          "url": "core-iosarm64-0.10.0-rc.413-metadata.jar",
+          "size": 261,
+          "sha512": "bd46e9f8e454a3df28c966098a362cfba03ff72f666d3513579b360d9e05c564a972001386217e0d00fe830897cc0cc49a51be360bf08b8009923eabc2097ae0",
+          "sha256": "b305993ce370d0e9e5c1ce7863195effaa6c4ecf372826f2c320b102545cb8dd",
+          "sha1": "3386bca933d3bb5495f7c0264b043bac3dc1c950",
+          "md5": "22a7c1756b5b0f90f8a8d60c2b8f8a15"
+        }
+      ]
+    }
+  ]
+}
