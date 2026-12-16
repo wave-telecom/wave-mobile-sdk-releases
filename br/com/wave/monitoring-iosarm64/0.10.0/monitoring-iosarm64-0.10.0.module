@@ -1,0 +1,149 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../monitoring/0.10.0/monitoring-0.10.0.module",
+    "group": "br.com.wave",
+    "module": "monitoring",
+    "version": "0.10.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "3.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.1.0"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "monitoring-iosArm64Main-0.10.0.klib",
+          "url": "monitoring-iosarm64-0.10.0.klib",
+          "size": 373928,
+          "sha512": "9f2f38e81d5a0b9a83b313eadde04cae5333d5652599e82ff01b34558d5b2d1b7908bdcde4a6f6bb37bd22c264746aada6da6f35df658b98726759a27b257738",
+          "sha256": "c49757f0145193ceb850bea43567621cc6835c0b5ebad7426676d02efecd9666",
+          "sha1": "128e9c26eb674005047718d1c376a10ac881cf40",
+          "md5": "cb99446085fefa839532ab92d6235fe3"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "3.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.1.0"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "monitoring-iosarm64-0.10.0-metadata.jar",
+          "url": "monitoring-iosarm64-0.10.0-metadata.jar",
+          "size": 10217,
+          "sha512": "8cdd5e87d8857714030dc316e6080579e7cef64c6c643e8263759ff2efe5e5e14e06342ba7397e7360fa6e617de66606950e6d2348321fbf60f0fb34c049db92",
+          "sha256": "b6aec4313f51cea3deeb2573615099f755dc3ee5c0521b74f86d9b990a944bb0",
+          "sha1": "e37a96139dc8bd6dbef36b5fd2412e4565b1e4f6",
+          "md5": "ead81f11683702a6303ed61ed3c2c271"
+        }
+      ]
+    }
+  ]
+}
