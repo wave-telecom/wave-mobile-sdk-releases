@@ -1,0 +1,237 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../monitoring/0.11.0-rc.419/monitoring-0.11.0-rc.419.module",
+    "group": "br.com.wave",
+    "module": "monitoring",
+    "version": "0.11.0-rc.419",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "br.com.wave",
+          "module": "core",
+          "version": {
+            "strictly": "0.11.0-rc.419",
+            "requires": "0.11.0-rc.419"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "runtime",
+          "version": {
+            "strictly": "0.11.0-rc.419",
+            "requires": "0.11.0-rc.419"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "composeblocks",
+          "version": {
+            "strictly": "0.11.0-rc.419",
+            "requires": "0.11.0-rc.419"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "viewblocks",
+          "version": {
+            "strictly": "0.11.0-rc.419",
+            "requires": "0.11.0-rc.419"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "webblocks",
+          "version": {
+            "strictly": "0.11.0-rc.419",
+            "requires": "0.11.0-rc.419"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "flows-sdk",
+          "version": {
+            "strictly": "0.11.0-rc.419",
+            "requires": "0.11.0-rc.419"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "flow-wrapper-kmp",
+          "version": {
+            "strictly": "0.11.0-rc.419",
+            "requires": "0.11.0-rc.419"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "monitoring.aar",
+          "url": "monitoring-android-0.11.0-rc.419.aar",
+          "size": 241085,
+          "sha512": "c078a891d56b95c738b06bae37a23025fdff369549add78cb8f565ac950098cb1c947643bca4c5259a7f25f83e20d5dd55f9df51ea7f5fe58591d8d8e8cf2970",
+          "sha256": "683719f88dec9bae616b55e57bf9be8eb11a74aa752bf8d21217d4776c036f00",
+          "sha1": "4b40d944765cd2118142870c301028f9821374a3",
+          "md5": "e217e0bb79282d7b6527b913ec2f29c9"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-okhttp",
+          "version": {
+            "requires": "3.1.0"
+          }
+        },
+        {
+          "group": "androidx.work",
+          "module": "work-runtime-ktx",
+          "version": {
+            "requires": "2.12.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.1.0"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.9.1"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "br.com.wave",
+          "module": "core",
+          "version": {
+            "strictly": "0.11.0-rc.419",
+            "requires": "0.11.0-rc.419"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "runtime",
+          "version": {
+            "strictly": "0.11.0-rc.419",
+            "requires": "0.11.0-rc.419"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "composeblocks",
+          "version": {
+            "strictly": "0.11.0-rc.419",
+            "requires": "0.11.0-rc.419"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "viewblocks",
+          "version": {
+            "strictly": "0.11.0-rc.419",
+            "requires": "0.11.0-rc.419"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "webblocks",
+          "version": {
+            "strictly": "0.11.0-rc.419",
+            "requires": "0.11.0-rc.419"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "flows-sdk",
+          "version": {
+            "strictly": "0.11.0-rc.419",
+            "requires": "0.11.0-rc.419"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "flow-wrapper-kmp",
+          "version": {
+            "strictly": "0.11.0-rc.419",
+            "requires": "0.11.0-rc.419"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "monitoring.aar",
+          "url": "monitoring-android-0.11.0-rc.419.aar",
+          "size": 241085,
+          "sha512": "c078a891d56b95c738b06bae37a23025fdff369549add78cb8f565ac950098cb1c947643bca4c5259a7f25f83e20d5dd55f9df51ea7f5fe58591d8d8e8cf2970",
+          "sha256": "683719f88dec9bae616b55e57bf9be8eb11a74aa752bf8d21217d4776c036f00",
+          "sha1": "4b40d944765cd2118142870c301028f9821374a3",
+          "md5": "e217e0bb79282d7b6527b913ec2f29c9"
+        }
+      ]
+    }
+  ]
+}

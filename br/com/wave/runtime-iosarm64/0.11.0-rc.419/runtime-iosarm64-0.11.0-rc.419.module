@@ -1,0 +1,163 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../runtime/0.11.0-rc.419/runtime-0.11.0-rc.419.module",
+    "group": "br.com.wave",
+    "module": "runtime",
+    "version": "0.11.0-rc.419",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "core",
+          "version": {
+            "requires": "0.11.0-rc.419"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.6.2"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.1.0"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "runtime-iosArm64Main-0.11.0-rc.419.klib",
+          "url": "runtime-iosarm64-0.11.0-rc.419.klib",
+          "size": 1308083,
+          "sha512": "45f9afa2ed155e5f7d99c474381300c582f2525983bdba785df517376d06327b8d3c851bafd7dd8674a853324612a4fdf2023b4d4b57ffec0b83fabe4783862b",
+          "sha256": "021b928b0625b01f7cc2a38c10c7a6e40ad3e2b7f552da73513d70594297889c",
+          "sha1": "9f78520c2063443735c2f2c1065c7b95b4a12beb",
+          "md5": "9ec5fca061d410c482536980fe94090d"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "core",
+          "version": {
+            "requires": "0.11.0-rc.419"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-datetime",
+          "version": {
+            "requires": "0.6.2"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.1.0"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "runtime-iosarm64-0.11.0-rc.419-metadata.jar",
+          "url": "runtime-iosarm64-0.11.0-rc.419-metadata.jar",
+          "size": 3452,
+          "sha512": "3f0e6f34617ab5c9bcff9bd2aa0cccf69e11e7f17c0da59649c798d48244503bbd636c8171cd52a8ec265d14000dc9c479b92a1850face91961e9a47082669e5",
+          "sha256": "7bb958cd601d3321557c8be6657afa94ba9e6e251dc55610012671d23653a79e",
+          "sha1": "d9d010bc1c826caa9a089d880f9ae0a93149f117",
+          "md5": "e2a6c2293d0563ed53f5a27e10ae0e1d"
+        }
+      ]
+    }
+  ]
+}
