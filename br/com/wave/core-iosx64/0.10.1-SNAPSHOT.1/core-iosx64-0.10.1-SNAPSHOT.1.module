@@ -1,0 +1,93 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../core/0.10.1-SNAPSHOT.1/core-0.10.1-SNAPSHOT.1.module",
+    "group": "br.com.wave",
+    "module": "core",
+    "version": "0.10.1-SNAPSHOT.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosX64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-iosX64Main-0.10.1-SNAPSHOT.1.klib",
+          "url": "core-iosx64-0.10.1-SNAPSHOT.1.klib",
+          "size": 400808,
+          "sha512": "f629c3b4ee14659b3d988b57c569b6aa7b127ae21c3bb8fe4d767f5c1c5170ada684ba8a1ae1da6c7e91b69da48d01c07d8b6b4bf06107eed4f91a0607137fe1",
+          "sha256": "daf50e47a46e89d7b5303ba7d17556d1d3b56f3864de52f28997ab117c8c5412",
+          "sha1": "825021a3be1146bd7e05c4dd9862d4774b10d310",
+          "md5": "f2973cdf7ed787ec6e3a52e62aeca5e9"
+        }
+      ]
+    },
+    {
+      "name": "iosX64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_x64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "core-iosx64-0.10.1-SNAPSHOT.1-metadata.jar",
+          "url": "core-iosx64-0.10.1-SNAPSHOT.1-metadata.jar",
+          "size": 261,
+          "sha512": "c5d6e5fa3d7d84181eab1fd70940658d33c90c947af7d0ac515b59d28ab728fced7a391d8ef3e11b1d3f6e25edd9ad49e367120a799e467988d3c1aded10c6fb",
+          "sha256": "a6919e46bd500bec78be546e2d6706ad03904bda0868eac6bf8c089cd8231144",
+          "sha1": "37207512a844d1c8ed8e9ce5f597eb4e7e403bb6",
+          "md5": "987021f4f0195ec9eb6623e49c106901"
+        }
+      ]
+    }
+  ]
+}

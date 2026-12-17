@@ -1,0 +1,227 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "br.com.wave",
+    "module": "viewblocks",
+    "version": "0.10.1-SNAPSHOT.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "br.com.wave",
+          "module": "core",
+          "version": {
+            "strictly": "0.10.1-SNAPSHOT.1",
+            "requires": "0.10.1-SNAPSHOT.1"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "runtime",
+          "version": {
+            "strictly": "0.10.1-SNAPSHOT.1",
+            "requires": "0.10.1-SNAPSHOT.1"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "monitoring",
+          "version": {
+            "strictly": "0.10.1-SNAPSHOT.1",
+            "requires": "0.10.1-SNAPSHOT.1"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "composeblocks",
+          "version": {
+            "strictly": "0.10.1-SNAPSHOT.1",
+            "requires": "0.10.1-SNAPSHOT.1"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "webblocks",
+          "version": {
+            "strictly": "0.10.1-SNAPSHOT.1",
+            "requires": "0.10.1-SNAPSHOT.1"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "flows-sdk",
+          "version": {
+            "strictly": "0.10.1-SNAPSHOT.1",
+            "requires": "0.10.1-SNAPSHOT.1"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "flow-wrapper-kmp",
+          "version": {
+            "strictly": "0.10.1-SNAPSHOT.1",
+            "requires": "0.10.1-SNAPSHOT.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "viewblocks-0.10.1-SNAPSHOT.1.aar",
+          "url": "viewblocks-0.10.1-SNAPSHOT.1.aar",
+          "size": 193571,
+          "sha512": "22f8a5aaed5450d8aa45166d4f710d673d8c918fe248cd9aaa778ed4413eb3cca55fbef7c9b4c54c445959689cde31aca79c3e2d8d771ff483128b017dc826bc",
+          "sha256": "c1760a1c616ea07fdaac23ea39a3a7276a5e9917cea72e42e9049ca13c8ec2b1",
+          "sha1": "81e1bdb00ae0fd300bae382d6f7b504ec4cc155f",
+          "md5": "9107a717c43b10e4875be03e9898d9d8"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "br.com.wave",
+          "module": "core",
+          "version": {
+            "requires": "0.10.1-SNAPSHOT.1"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "runtime",
+          "version": {
+            "requires": "0.10.1-SNAPSHOT.1"
+          }
+        },
+        {
+          "group": "androidx.core",
+          "module": "core-ktx",
+          "version": {
+            "requires": "1.17.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.7.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        }
+      ],
+      "dependencyConstraints": [
+        {
+          "group": "br.com.wave",
+          "module": "core",
+          "version": {
+            "strictly": "0.10.1-SNAPSHOT.1",
+            "requires": "0.10.1-SNAPSHOT.1"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "runtime",
+          "version": {
+            "strictly": "0.10.1-SNAPSHOT.1",
+            "requires": "0.10.1-SNAPSHOT.1"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "monitoring",
+          "version": {
+            "strictly": "0.10.1-SNAPSHOT.1",
+            "requires": "0.10.1-SNAPSHOT.1"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "composeblocks",
+          "version": {
+            "strictly": "0.10.1-SNAPSHOT.1",
+            "requires": "0.10.1-SNAPSHOT.1"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "webblocks",
+          "version": {
+            "strictly": "0.10.1-SNAPSHOT.1",
+            "requires": "0.10.1-SNAPSHOT.1"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "flows-sdk",
+          "version": {
+            "strictly": "0.10.1-SNAPSHOT.1",
+            "requires": "0.10.1-SNAPSHOT.1"
+          }
+        },
+        {
+          "group": "br.com.wave",
+          "module": "flow-wrapper-kmp",
+          "version": {
+            "strictly": "0.10.1-SNAPSHOT.1",
+            "requires": "0.10.1-SNAPSHOT.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "viewblocks-0.10.1-SNAPSHOT.1.aar",
+          "url": "viewblocks-0.10.1-SNAPSHOT.1.aar",
+          "size": 193571,
+          "sha512": "22f8a5aaed5450d8aa45166d4f710d673d8c918fe248cd9aaa778ed4413eb3cca55fbef7c9b4c54c445959689cde31aca79c3e2d8d771ff483128b017dc826bc",
+          "sha256": "c1760a1c616ea07fdaac23ea39a3a7276a5e9917cea72e42e9049ca13c8ec2b1",
+          "sha1": "81e1bdb00ae0fd300bae382d6f7b504ec4cc155f",
+          "md5": "9107a717c43b10e4875be03e9898d9d8"
+        }
+      ]
+    }
+  ]
+}

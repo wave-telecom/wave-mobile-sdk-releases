@@ -1,0 +1,149 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../monitoring/0.10.1-SNAPSHOT.1/monitoring-0.10.1-SNAPSHOT.1.module",
+    "group": "br.com.wave",
+    "module": "monitoring",
+    "version": "0.10.1-SNAPSHOT.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.3"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "3.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.1.0"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "monitoring-iosSimulatorArm64Main-0.10.1-SNAPSHOT.1.klib",
+          "url": "monitoring-iossimulatorarm64-0.10.1-SNAPSHOT.1.klib",
+          "size": 374048,
+          "sha512": "5db7457ad20b119bc2cbf6477a880d946d60231e3ff529cb3839b7ff006e643f2e800c0af922ab1ff0b6f36bd91fcc3f3137b9e04f95990c529dd35ac535c31f",
+          "sha256": "17417d58f7f57380473ee6e5331a2f295af0df0bc8e66643a4fbc69b75868c4c",
+          "sha1": "919f9535c4046e0dd06445e170d355d0f95b7071",
+          "md5": "be87f86e5f896f4465246950e5fb4622"
+        }
+      ]
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.0"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-darwin",
+          "version": {
+            "requires": "3.1.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.7.3"
+          }
+        },
+        {
+          "group": "io.ktor",
+          "module": "ktor-client-core",
+          "version": {
+            "requires": "3.1.0"
+          }
+        },
+        {
+          "group": "com.squareup.okio",
+          "module": "okio",
+          "version": {
+            "requires": "3.9.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "monitoring-iossimulatorarm64-0.10.1-SNAPSHOT.1-metadata.jar",
+          "url": "monitoring-iossimulatorarm64-0.10.1-SNAPSHOT.1-metadata.jar",
+          "size": 10217,
+          "sha512": "3ade9af27ae9f7a0983c327ccd54b814b095fc6a6b784fcafcb2a8b542a3d00678b8c9fc4bea7ba64a05b7c6a175fc41bdbfe38729225e79cbdbf7709c17cfff",
+          "sha256": "b0def224b78c754b212ba437e306febc106bfb20534a9cdf94a17a6fd5747597",
+          "sha1": "56fa95e47383b77da299c23b143b489cbbfc1331",
+          "md5": "cf3ddc0591f7f4c6e47351f879248119"
+        }
+      ]
+    }
+  ]
+}
